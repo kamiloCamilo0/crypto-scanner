@@ -118,9 +118,10 @@
    "t2": 3698.634642857143,
    "t": 1795800292817,
    "t0": 1795799700000,
-   "checked": 1795968000000,
+   "checked": 1795991400000,
    "t1hit": true,
-   "status": "open"
+   "status": "closed",
+   "result": "expired"
   }
  ],
  "stats": {
@@ -128,7 +129,7 @@
    "win2": 0,
    "win1": 1,
    "loss": 6,
-   "expired": 0
+   "expired": 1
   }
  }
 }
